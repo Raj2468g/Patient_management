@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "248478404019",
+    "project_id": "patientmanage-f6b08",
+    "storage_bucket": "patientmanage-f6b08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248478404019:android:0e3fb94f113acbba030fc6",
+        "android_client_info": {
+          "package_name": "com.example.patient_management_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAa9jUVZk_M3_Pil9990of5WNkfG9xyekw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
